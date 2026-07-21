@@ -1,0 +1,47 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    background-color: #0F172A;
+    color: #F8FAFC;
+    text-align: center;
+    margin: 5% 20% 20%;
+    border-radius: 35px;
+}
+
+header{
+    text-align: center;
+    padding: 5%;
+    margin-top: 10%;
+}
+h6{
+    text-align: right;
+    text-decoration: underline;
+}
+
+.servicio1,.servicio2,.servicio3{
+    padding: 2%;
+    text-align: justify;
+    background-color: #18335e;
+}
+.servicio2{
+    background-color: red;
+}
+.servicio3{
+    background-color: green;
+}
+.contacto-acciones{
+    margin-bottom: 2%;
+    padding: 2%;
+    background-color: #3B82F6;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
